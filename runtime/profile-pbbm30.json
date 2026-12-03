@@ -1,0 +1,8 @@
+{
+  "model": "PBBM30",
+  "display_name": "OPPO A5 PBBM30",
+  "action_root": "actions/pbbm30",
+  "firmware_manifest": "firmware-pbbm30-required.json",
+  "firehose_loader": "bin/R15_NEO.elf",
+  "firehose_loader_sha256": "4cef43f91a0fdd609e9593399c29d68bc6af6e74c1c05e8e2e0a4e0b2131655d"
+}

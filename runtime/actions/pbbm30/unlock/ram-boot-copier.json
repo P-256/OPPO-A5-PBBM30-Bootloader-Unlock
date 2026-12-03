@@ -1,0 +1,50 @@
+{
+  "address": "0x0807f000",
+  "length": 1568,
+  "sha256": "b9fa0781d34e671fa48158966d4ff7e5c97b839c0215609518db0331535da768",
+  "segments": [
+    {
+      "source": 2181480172,
+      "destination": 2244608,
+      "filesz": 8124,
+      "memsz": 8124
+    },
+    {
+      "source": 2181488296,
+      "destination": 2252800,
+      "filesz": 6848,
+      "memsz": 6880
+    },
+    {
+      "source": 2181383644,
+      "destination": 134217728,
+      "filesz": 0,
+      "memsz": 12288
+    },
+    {
+      "source": 2181050368,
+      "destination": 134238208,
+      "filesz": 333276,
+      "memsz": 333276
+    },
+    {
+      "source": 2181383644,
+      "destination": 134578176,
+      "filesz": 0,
+      "memsz": 4096
+    },
+    {
+      "source": 2181383644,
+      "destination": 134582272,
+      "filesz": 96528,
+      "memsz": 134268
+    },
+    {
+      "source": 2181480172,
+      "destination": 2255486976,
+      "filesz": 0,
+      "memsz": 440796
+    }
+  ],
+  "partition_commands": false
+}
